@@ -1,0 +1,72 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Name -->
+        <EditText
+            android:id="@+id/name"
+            android:hint="Enter Name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/email"
+            android:hint="Enter Email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Birthdate Button -->
+        <Button
+            android:id="@+id/birthBtn"
+            android:text="Select Birthdate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Birthdate Display -->
+        <TextView
+            android:id="@+id/birthText"
+            android:text="Birthdate: Not Selected"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- System Date -->
+        <TextView
+            android:id="@+id/systemDate"
+            android:text="System Date"
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- System Time -->
+        <TextView
+            android:id="@+id/systemTime"
+            android:text="System Time"
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Submit -->
+        <Button
+            android:id="@+id/submitBtn"
+            android:text="Submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Result -->
+        <TextView
+            android:id="@+id/resultText"
+            android:text="Output will appear here"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>

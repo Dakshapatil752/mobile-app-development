@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">RegistrationForm</string>
+
+    <string-array name="courses">
+        <item>B.Tech</item>
+        <item>BCA</item>
+        <item>MCA</item>
+        <item>MBA</item>
+    </string-array>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary colors -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="secondary">#03DAC5</color>
+
+    <!-- App UI colors -->
+    <color name="app_background">#FFFFFF</color>
+    <color name="button_text">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#000000</color>
+    <color name="text_hint">#808080</color>
+
+</resources>

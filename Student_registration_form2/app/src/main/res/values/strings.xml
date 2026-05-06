@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Student_registration_form</string>
+        <string name="title_registration">Student Registration</string>
+        <string name="hint_name">Enter Name</string>
+        <string name="hint_roll">Enter Roll Number</string>
+        <string name="hint_email">Enter Email</string>
+        <string name="hint_mobile">Enter Mobile Number</string>
+        <string name="hint_course">Enter Course</string>
+        <string name="btn_register">Register</string>
+</resources>
